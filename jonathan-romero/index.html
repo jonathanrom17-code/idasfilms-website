@@ -173,7 +173,8 @@
       margin-top: clamp(1.75rem, 4vw, 3rem);
     }
 
-    .youtube-grid {
+    .youtube-grid,
+    .project-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: clamp(1.1rem, 3vw, 2rem);
@@ -238,6 +239,29 @@
       color: var(--accent);
       font-size: 0.9rem;
       text-underline-offset: 0.2em;
+    }
+
+    .project-player {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 0.25rem;
+      background: var(--surface);
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      margin-top: 0.25rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .project-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
     }
 
     .contact-link {
@@ -310,7 +334,7 @@
     }
 
     @media (max-width: 30rem) {
-      .youtube-grid { grid-template-columns: 1fr; }
+      .youtube-grid, .project-grid { grid-template-columns: 1fr; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -329,6 +353,7 @@
         <a href="#instagram">Instagram</a>
         <a href="#photography">Photography</a>
         <a href="#contact">Contact</a>
+        <a href="#side-projects">Side Projects</a>
       </nav>
     </div>
   </header>
@@ -477,6 +502,62 @@
     <section class="section" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact</h2>
       <a class="contact-link" href="mailto:jonathanrom17@gmail.com?subject=Jonathan%20Romero%20portfolio%20inquiry">jonathanrom17@gmail.com</a>
+    </section>
+
+    <section class="section" id="side-projects" aria-labelledby="side-projects-title">
+      <div class="section-title">
+        <h2 id="side-projects-title">Side Projects</h2>
+      </div>
+      <div class="project-grid">
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/1094225499"
+                  title="Mac and Cheese" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/1094225499"
+               aria-label="Watch Mac and Cheese on Vimeo">Mac and Cheese</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/1094279169"
+                  title="Scene Example" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/1094279169"
+               aria-label="Watch Scene Example on Vimeo">Scene Example</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/683532598"
+                  title="America’s Problem with Community Districting" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/683532598"
+               aria-label="Watch America’s Problem with Community Districting on Vimeo">America’s Problem with Community Districting</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/683549243"
+                  title="Fuerte Point Studio 2" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/683549243"
+               aria-label="Watch Fuerte Point Studio 2 on Vimeo">Fuerte Point Studio 2</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/851469465"
+                  title="Caligo" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/851469465"
+               aria-label="Watch Caligo on Vimeo">Caligo</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <iframe class="project-player" src="https://player.vimeo.com/video/851472132"
+                  title="House 1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+          <figcaption>
+            <a class="project-link" href="https://vimeo.com/851472132"
+               aria-label="Watch House 1 on Vimeo">House 1</a>
+          </figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 
