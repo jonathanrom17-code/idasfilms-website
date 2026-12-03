@@ -247,7 +247,20 @@
       aspect-ratio: 16 / 9;
       border: 0;
       border-radius: 0.25rem;
-      background: var(--surface);
+      background: #000;
+    }
+
+    .project-portrait-grid {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: inherit;
+      width: min(100%, 32rem);
+      justify-self: center;
+    }
+
+    .project-portrait-grid .project-player {
+      aspect-ratio: 9 / 16;
     }
 
     .project-link {
@@ -510,7 +523,7 @@
       </div>
       <div class="project-grid">
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/683532598"
+          <iframe class="project-player" src="https://player.vimeo.com/video/683532598?transparent=0"
                   title="America’s Problem with Community Districting" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/683532598"
@@ -518,7 +531,7 @@
           </figcaption>
         </figure>
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/683549243"
+          <iframe class="project-player" src="https://player.vimeo.com/video/683549243?transparent=0"
                   title="Fuerte Point Studio 2" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/683549243"
@@ -526,7 +539,7 @@
           </figcaption>
         </figure>
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/851458735"
+          <iframe class="project-player" src="https://player.vimeo.com/video/851458735?transparent=0"
                   title="Wedding 1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/851458735"
@@ -534,7 +547,7 @@
           </figcaption>
         </figure>
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/851467253"
+          <iframe class="project-player" src="https://player.vimeo.com/video/851467253?transparent=0"
                   title="Wedding 2" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/851467253"
@@ -542,7 +555,7 @@
           </figcaption>
         </figure>
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/1094279169"
+          <iframe class="project-player" src="https://player.vimeo.com/video/1094279169?transparent=0"
                   title="Scene Example" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/1094279169"
@@ -550,29 +563,31 @@
           </figcaption>
         </figure>
         <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/1094225499"
+          <iframe class="project-player" src="https://player.vimeo.com/video/1094225499?transparent=0"
                   title="Mac and Cheese" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
           <figcaption>
             <a class="project-link" href="https://vimeo.com/1094225499"
                aria-label="Watch Mac and Cheese on Vimeo">Mac and Cheese</a>
           </figcaption>
         </figure>
-        <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/851472132"
-                  title="House 1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
-          <figcaption>
-            <a class="project-link" href="https://vimeo.com/851472132"
-               aria-label="Watch House 1 on Vimeo">House 1</a>
-          </figcaption>
-        </figure>
-        <figure>
-          <iframe class="project-player" src="https://player.vimeo.com/video/851471852"
-                  title="House 2" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
-          <figcaption>
-            <a class="project-link" href="https://vimeo.com/851471852"
-               aria-label="Watch House 2 on Vimeo">House 2</a>
-          </figcaption>
-        </figure>
+        <div class="project-portrait-grid">
+          <figure>
+            <iframe class="project-player" src="https://player.vimeo.com/video/851472132?transparent=0"
+                    title="House 1" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+            <figcaption>
+              <a class="project-link" href="https://vimeo.com/851472132"
+                 aria-label="Watch House 1 on Vimeo">House 1</a>
+            </figcaption>
+          </figure>
+          <figure>
+            <iframe class="project-player" src="https://player.vimeo.com/video/851471852?transparent=0"
+                    title="House 2" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+            <figcaption>
+              <a class="project-link" href="https://vimeo.com/851471852"
+                 aria-label="Watch House 2 on Vimeo">House 2</a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>
