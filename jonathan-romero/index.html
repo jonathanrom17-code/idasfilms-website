@@ -200,6 +200,46 @@
       object-fit: cover;
     }
 
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+      gap: clamp(1.1rem, 3vw, 2rem);
+    }
+
+    .reel {
+      width: 100%;
+      max-width: 27rem;
+      container-type: inline-size;
+    }
+
+    .reel iframe {
+      display: block;
+      width: 100%;
+      /* Instagram's 4:5 player plus the account and action rows. */
+      height: calc(125cqw + 13.25rem);
+      border: 0;
+      border-radius: 0.25rem;
+      background: var(--surface);
+    }
+
+    .reel figcaption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0 0.6rem;
+      margin-top: 0.3rem;
+    }
+
+    .reel-link {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      color: var(--accent);
+      font-size: 0.9rem;
+      text-underline-offset: 0.2em;
+    }
+
     .contact-link {
       display: inline-flex;
       min-height: 2.75rem;
@@ -286,6 +326,7 @@
       <a class="brand" href="#main" aria-label="Jonathan Romero portfolio introduction">JR</a>
       <nav aria-label="Portfolio">
         <a href="#youtube">YouTube</a>
+        <a href="#instagram">Instagram</a>
         <a href="#photography">Photography</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -352,6 +393,55 @@
           <img class="youtube-thumbnail" src="https://i.ytimg.com/vi/WcouJgWJk40/hqdefault.jpg" width="480" height="270" alt="" loading="lazy" decoding="async">
           <span class="youtube-name">Subject To Real Estate For Beginners</span>
         </a>
+      </div>
+    </section>
+
+    <section class="section" id="instagram" aria-labelledby="instagram-title">
+      <div class="section-title">
+        <h2 id="instagram-title">Instagram reels</h2>
+        <p>Filmed by Jonathan Romero.</p>
+      </div>
+      <div class="reels-grid">
+        <figure class="reel">
+          <iframe src="https://www.instagram.com/reel/DchDf0jiVuW/embed/" title="Mikey Taylor reel 1"
+                  loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <figcaption>
+            <span>Mikey Taylor</span>
+            <a class="reel-link" href="https://www.instagram.com/reel/DchDf0jiVuW/" aria-label="Watch Mikey Taylor reel 1 on Instagram">Watch on Instagram</a>
+          </figcaption>
+        </figure>
+        <figure class="reel">
+          <iframe src="https://www.instagram.com/reel/DbWlYgVD8D2/embed/" title="Mikey Taylor reel 2"
+                  loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <figcaption>
+            <span>Mikey Taylor</span>
+            <a class="reel-link" href="https://www.instagram.com/reel/DbWlYgVD8D2/" aria-label="Watch Mikey Taylor reel 2 on Instagram">Watch on Instagram</a>
+          </figcaption>
+        </figure>
+        <figure class="reel">
+          <iframe src="https://www.instagram.com/reel/DbUFpPBAc71/embed/" title="Mikey Taylor reel 3"
+                  loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <figcaption>
+            <span>Mikey Taylor</span>
+            <a class="reel-link" href="https://www.instagram.com/reel/DbUFpPBAc71/" aria-label="Watch Mikey Taylor reel 3 on Instagram">Watch on Instagram</a>
+          </figcaption>
+        </figure>
+        <figure class="reel">
+          <iframe src="https://www.instagram.com/reel/DeF2_AdgbwW/embed/" title="Cash Peterman reel 1"
+                  loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <figcaption>
+            <span>Cash Peterman</span>
+            <a class="reel-link" href="https://www.instagram.com/reel/DeF2_AdgbwW/" aria-label="Watch Cash Peterman reel 1 on Instagram">Watch on Instagram</a>
+          </figcaption>
+        </figure>
+        <figure class="reel">
+          <iframe src="https://www.instagram.com/reel/DeFF7KXvhIN/embed/" title="Cash Peterman reel 2"
+                  loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+          <figcaption>
+            <span>Cash Peterman</span>
+            <a class="reel-link" href="https://www.instagram.com/reel/DeFF7KXvhIN/" aria-label="Watch Cash Peterman reel 2 on Instagram">Watch on Instagram</a>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
